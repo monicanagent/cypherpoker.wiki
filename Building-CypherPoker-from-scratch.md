@@ -4,4 +4,4 @@
 2. Open the necessary projects: https://github.com/monicanagent/cypherpoker/wiki/Opening-a-project
 3. Compile them*: https://github.com/monicanagent/cypherpoker/wiki/Compiling-a-project
 
-* - The order in which this is done is important but not currently relevant. Watch this page for updates.
+*- The order in which this is done is important but not currently relevant. Watch this page for updates.
