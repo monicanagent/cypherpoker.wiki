@@ -1,0 +1,1 @@
+Static constants used to designate commands and option updates between Workers and their host.
