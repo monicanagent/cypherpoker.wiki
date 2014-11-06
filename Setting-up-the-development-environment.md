@@ -2,7 +2,7 @@
 
 1. Create a folder to store the source code. The name "cypherpoker" is recommended but any valid name can be used.
 2. Download the latest source code revision. This can be done in one of two ways:
-   1. Download a ZIP file of the latest repository and unzip it into the folder created in step 1:
+   1. Download a master ZIP file of the latest repository and unzip it into the folder created in step 1: https://github.com/monicanagent/cypherpoker/archive/master.zip
    2. Download and install TortoiseSVN.
       1. Once TortoiseSVN is installed, right-click on the folder created in step 1 and select "SVN Checkout..." from the context menu.
       2. Enter the URL of the CypherPoker repository on GitHub (https://github.com/monicanagent/cypherpoker), and click OK. Advanced users may choose to use a Git client here instead.
