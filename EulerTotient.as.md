@@ -1,0 +1,1 @@
+Calculates Euler's totient, or phi(n), using BigInt arbitrary-length integers. Adapted from Alexei Kourbatov's JavaScript implementation (http://www.javascripter.net/math/calculators/eulertotientfunction.htm).
