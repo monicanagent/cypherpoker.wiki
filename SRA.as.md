@@ -1,0 +1,3 @@
+Contains the core cryptographic operations of the extended SRA cryptosystem. The SRA class makes use of the preceding classes: [RNG](https://github.com/monicanagent/cypherpoker/wiki/RNG.as), [BigInt](https://github.com/monicanagent/cypherpoker/wiki/BigInt.as), [EulerTotient](https://github.com/monicanagent/cypherpoker/wiki/EulerTotient.as), and [SRAKey](https://github.com/monicanagent/cypherpoker/wiki/SRAKey.as).
+
+The SRA class may be be used in single-threaded environments but will likely produce script timeout errors at higher CB lengths.
