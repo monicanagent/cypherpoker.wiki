@@ -1,0 +1,1 @@
+A port of Leemon Baird's BigInt.js library. Contains most of the core cryptographic algorithms for arbitrary-length integers.
