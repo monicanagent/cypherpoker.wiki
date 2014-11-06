@@ -1,0 +1,1 @@
+Interface for any class implementing handling of cryptographic keys and other related extended SRA parameters.
