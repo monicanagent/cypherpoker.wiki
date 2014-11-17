@@ -1,4 +1,4 @@
-# CryptoWorkerHost
+### CryptoWorkerHost
 
 The CryptoWorkerHost provides a functional interface to the CryptoWorker.
 
@@ -6,7 +6,7 @@ The CryptoWorker may either be operated as a single or a multi-threaded process 
 
 All commands and option updates sent from the host to the CryptoWorker are assumed to be asynchronous (events). For ease of use the synchronous, direct, or single-threaded mode also dispatches events rather than returning results directly.
 
-## Instantiating CryptoWorkerHost
+#### Instantiating CryptoWorkerHost
 
 Creating a managed CryptoWorker instance is as simple as creating a new CryptoWorkerHost instance.
 
@@ -16,7 +16,7 @@ The optional parameter allows you to explicitly disable multi-threading. If mult
 
 Note that the CryptoWorker.swf file referenced by the CryptoWorkerHost class must be a valid SWF built from the CryptoWorker project. With some modifications to the CryptoWorkerHost this file may also be loaded at runtime but this is not currently supported.
 
-## Using CryptoWorkerHost
+#### Using CryptoWorkerHost
 
 The CryptoWorkerHost includes functions that are closely associated with ones in the CryptoWorker. All functions are invoked asynchronously which means that an event listener is required in order to process responses. Additionally, the CryptoWorker may report debugging or progress throughout and between requests.
 
@@ -39,14 +39,14 @@ of being processed sequentially the requets are fulfilled concurrently and in a 
 
 Even if using the single-threaded model of operation an application will benefit from this approach by allowing three different event listeners to handle the three discrete calls rather than relying on a single handler.
 
-## Troubleshooting CryptoWorkerHost
+#### Troubleshooting CryptoWorkerHost
 
-Problem: CryptoWorker doesn't respond
+**Problem: CryptoWorker doesn't respond**
 
 One of the most common problems encountered with the CrytpoWorkerHost is a seemingly unresponsive CryptoWorker. Various commands may be issued to the CryptoWorker without error but no response will be received. Additional symptoms may include missing startup status messages (indicating the readiness of the CryptoWorker), and other expected but missing behaviours.
 
-Solution 1: Adobe's implementation of Workers appears to conflict with their runtime debugging system. If the CryptoWorker is compiled in "Debug" mode it will not be able to establish communication with the host. Recompile the CryptoWorker in "Release" mode to fix the problem.
+_Solution 1_: Adobe's implementation of Workers appears to conflict with their runtime debugging system. If the CryptoWorker is compiled in "Debug" mode it will not be able to establish communication with the host. Recompile the CryptoWorker in "Release" mode to fix the problem.
 
-Solution 2: If you've made changes to the CryptoWorker is't possible that it may be experiencing runtime errors which are not reported from workers. Try fixing the CrytpoWorker in isolation first and then use the CryptoWorkerHosts's debug events (CryptoWorkerHostEvent.DEBUG) to continue debugging in the host.
+_Solution 2_: If you've made changes to the CryptoWorker is't possible that it may be experiencing runtime errors which are not reported from workers. Try fixing the CrytpoWorker in isolation first and then use the CryptoWorkerHosts's debug events (CryptoWorkerHostEvent.DEBUG) to continue debugging in the host.
 
-Solution 3: The CryptoWorker may simply be busy with a lengthy operation. Enable progress reporting and listen to the progress events (CryptoWorkerHostEvent.PROGRESS) from the host to monitor the operation. Some operations will report numeric or percentage based progress but where such calculations are not possible a brief "still working" progress is reported at regular intervals.
+_Solution 3_: The CryptoWorker may simply be busy with a lengthy operation. Enable progress reporting and listen to the progress events (CryptoWorkerHostEvent.PROGRESS) from the host to monitor the operation. Some operations will report numeric or percentage based progress but where such calculations are not possible a brief "still working" progress is reported at regular intervals.
