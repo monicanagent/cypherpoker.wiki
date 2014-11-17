@@ -50,3 +50,5 @@ _Solution 1_: Adobe's implementation of Workers appears to conflict with their r
 _Solution 2_: If you've made changes to the CryptoWorker is't possible that it may be experiencing runtime errors which are not reported from workers. Try fixing the CrytpoWorker in isolation first and then use the CryptoWorkerHosts's debug events (CryptoWorkerHostEvent.DEBUG) to continue debugging in the host.
 
 _Solution 3_: The CryptoWorker may simply be busy with a lengthy operation. Enable progress reporting and listen to the progress events (CryptoWorkerHostEvent.PROGRESS) from the host to monitor the operation. Some operations will report numeric or percentage based progress but where such calculations are not possible a brief "still working" progress is reported at regular intervals.
+
+Source code and inline documentation: https://github.com/monicanagent/cypherpoker/blob/master/Libraries/P2P3/P2P3E/src/p2p3/workers/CryptoWorkerHost.as
