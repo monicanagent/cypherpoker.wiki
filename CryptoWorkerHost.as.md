@@ -24,15 +24,15 @@ The CryptoWorkerHost is responsible for queueing requests when its associated Cr
 
 The CryptoWorkerHost doesn't attempt to do any load balancing between itself and other instances so it's advisable to spread requests among available CryptoWorkerHost instances. For example, the functions generateRandom, generateRandomPrime, and generateRandomSRAKey may be distributed among three CryptoWorkerHost instances like this:
 	
-`var workerHost1:CryptoWorkerHost=new CryptoWorkerHost(true);`
-`var workerHost2:CryptoWorkerHost=new CryptoWorkerHost(true);`
-`var workerHost3:CryptoWorkerHost=new CryptoWorkerHost(true);`
-`workerHost1.addEventListener(CryptoWorkerHostEvent.RESPONSE, this.onGenerateRandom);`
-`workerHost2.addEventListener(CryptoWorkerHostEvent.RESPONSE, this.onGenerateRandomPrime);`
-`workerHost3.addEventListener(CryptoWorkerHostEvent.RESPONSE, this.onGenerateRandomSRAKey);`
-`workerHost1.generateRandom(2048);`
-`workerHost2.generateRandomPrime(2048);`
-`workerHost3.generateRandomSRAKey(null, false, 2048);`
+> var workerHost1:CryptoWorkerHost=new CryptoWorkerHost(true);
+> var workerHost2:CryptoWorkerHost=new CryptoWorkerHost(true);
+> var workerHost3:CryptoWorkerHost=new CryptoWorkerHost(true);
+> workerHost1.addEventListener(CryptoWorkerHostEvent.RESPONSE, this.onGenerateRandom);
+> workerHost2.addEventListener(CryptoWorkerHostEvent.RESPONSE, this.onGenerateRandomPrime);
+> workerHost3.addEventListener(CryptoWorkerHostEvent.RESPONSE, this.onGenerateRandomSRAKey);
+> workerHost1.generateRandom(2048);
+> workerHost2.generateRandomPrime(2048);
+> workerHost3.generateRandomSRAKey(null, false, 2048);
 
 All three functions are generating 2048-bit values which will require some time to compute. By creating three instance of CryptoWorkerHost we are distributing the discrete function calls evenly between the workers. Instead
 of being processed sequentially the requets are fulfilled concurrently and in a shorter amount of time.
