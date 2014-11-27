@@ -40,7 +40,7 @@ In the context of P2P3, a clique is a number of players engaged in a mutual game
 
 7. Step 5 is repeated until all players have encrypted and shuffled the TEs from previous operations. The final result is a randomized, multi-encrypted token "deck", or RED. The dealer broadcasts the RED to all players.
 
-###Process B: Deal-###
+###Process B: Deal###
 
 1. The dealer generates a random path and broadcasts a selection operation request to the first player in the path.
 
