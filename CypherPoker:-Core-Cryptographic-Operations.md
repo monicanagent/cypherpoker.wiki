@@ -8,7 +8,7 @@ The deciding factor in what constitutes a completed "activity", as used below, i
 
 In most activity transactions the crypto key pair, K, is kept private. It is released publicly once the activity has fully completed and requires verification. Multiple K such as may be generated during re-keying operations are stored in a key chain, KC.
 
-1. At or before activity startup a group crypto byte length, CB, is determined for subsequent operations. The CB length is the baseline value of desired cryptographic security, performance, and host environment support*.
+1. At or before activity startup a group crypto byte length, CB, is determined for subsequent operations. The CB length is the baseline value of desired cryptographic security, performance, and host environment support**.
 
 2. A random CB-length prime integer, P, is generated using Maurer's Method by the activity leader. This value is shared with all participants for subsequent operations.
 
