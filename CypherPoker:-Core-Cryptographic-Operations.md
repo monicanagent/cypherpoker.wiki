@@ -18,7 +18,7 @@ In most activity transactions the crypto key pair, K, is kept private. It is rel
 
     b) KD is calculated as the modular multiplicative inverse of KE using the Extended Euclidean algorithm, or egcd function.
 
-    - This means a trade-off between security and performance and the limitations of the host environment (device hardware, operating system, etc.)
+    * This means a trade-off between security and performance and the limitations of the host environment (device hardware, operating system, etc.)
 
 ###Token Generation###
 
