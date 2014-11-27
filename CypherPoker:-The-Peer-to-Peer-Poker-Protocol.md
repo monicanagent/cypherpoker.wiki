@@ -54,7 +54,7 @@ In the context of P2P3, a clique is a number of players engaged in a mutual game
 
 2. The next player performs a decryption operation using their private KD on the received TEs, in the path order specified by the initiating player in step 1, and broadcasts the results to the next player specified in the path.
 
-3.Step 2 is repeated until the final player, the initiating player, decrypts the TEs using their private KD. The resulting TPs should map to the card value(s) from Process A step 2.
+3. Step 2 is repeated until the final player, the initiating player, decrypts the TEs using their private KD. The resulting TPs should map to the card value(s) from Process A step 2.
 
 ###Process D: Community / Flop Card Selection###
 
