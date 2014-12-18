@@ -1,4 +1,4 @@
-Project file: /Lounge/InstantLocalLounge/InstantLocalLounge-web.as3proj
+Project file: **/Lounge/InstantLocalLounge/InstantLocalLounge-web.as3proj**
 
 The following classes define a simple Lounge implementation that automatically connects players after a certain timeout over LAN / WLAN.
 
