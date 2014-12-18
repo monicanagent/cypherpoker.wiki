@@ -9,6 +9,7 @@ CLASSES
 [InstantLocalLounge.as](https://github.com/monicanagent/cypherpoker/wiki/InstantLocalLounge.as) - /Lounge/InstantLocalLounge/src/InstantLocalLounge.as
 
 [IView.as](https://github.com/monicanagent/cypherpoker/wiki/IView.as) - /Lounge/common/org/cg/interfaces/IView.as
+
 [DebugView.as](https://github.com/monicanagent/cypherpoker/wiki/DebugView.as) - /Lounge/common/org/cg/DebugView.as
 
 [GlobalDispatcher.as](https://github.com/monicanagent/cypherpoker/wiki/GlobalDispatcher.as) - /Lounge/common/org/cg/GlobalDispatcher.as
