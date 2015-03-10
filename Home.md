@@ -1,4 +1,4 @@
-There's not much to look at yet but here are some things to get you started while the wiki takes shape:
+Welcome to the CypherPoker Wiki on GitHub. Here are some useful Wiki pages for working with the source code:
 
 **Building CypherPoker from scratch** - https://github.com/monicanagent/cypherpoker/wiki/Building-CypherPoker-from-scratch
 
