@@ -9,7 +9,7 @@ b) Poker Card Game (https://github.com/monicanagent/cypherpoker/blob/master/Game
 
 c) Lounge (https://github.com/monicanagent/cypherpoker/blob/master/Lounge/InstantLocalLounge-web/InstantLocalLounge-web.as3proj)
 
-**Final binary output is generated into: https://github.com/monicanagent/cypherpoker/tree/master/bin-output**
+**Final binary output is generated into the root "bin-output" directory.**
 
 _Information on opening FlashDevelop project files: https://github.com/monicanagent/cypherpoker/wiki/Opening-a-project_
 
