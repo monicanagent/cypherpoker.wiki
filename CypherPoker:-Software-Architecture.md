@@ -44,4 +44,4 @@ Generally speaking the Game Engine and its components store game and transaction
 
 The final piece in the software stack includes a variety of components that plug into the Game Engine. In CypherPoker, for example, a betting module is included with the game engine to provide betting services. When cryptocurrencies are employed, this module can either be updated or swapped out without affecting other game logic, user interface management, and so on. This modular configurability also extends to non-technical users via XML files and external assets.
 
-Other game engine components include the currency formatter and blinds timer.
+Other game engine components include the currency formatter, hand analyzer, and blinds timer.
