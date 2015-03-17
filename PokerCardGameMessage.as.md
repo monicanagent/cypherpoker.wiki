@@ -2,4 +2,4 @@ Defines and handles [peer messages](https://github.com/monicanagent/cypherpoker/
 
 Most poker card game peer messages involve multi-party cryptographic operations.
 
-Source code and inline documentation: https://github.com/monicanagent/cypherpoker/blob/master/GameEngines/PokerCardGame/PokerCardGameMessage.as
+Source code and inline documentation: https://github.com/monicanagent/cypherpoker/blob/master/GameEngines/PokerCardGame/src/PokerCardGameMessage.as
