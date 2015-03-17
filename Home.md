@@ -8,7 +8,7 @@ Welcome to the CypherPoker Wiki on GitHub. Here are some introductory pages for 
 
 **CypherPoker: Software Architecture** - https://github.com/monicanagent/cypherpoker/wiki/CypherPoker:-Software-Architecture
 
-==Terminology==
+### Terminology
 
 During the construction of CypherPoker I've tried to stick as close to established Texas Hold'em naming conventions as possible. In a few instances, however, it was necessary to deviate from them in order to accommodate similarly named but functionally different pieces; these are explained below:
 
