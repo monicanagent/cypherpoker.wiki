@@ -1,0 +1,3 @@
+Main poker card game class extending [BaseCardGame](https://github.com/monicanagent/cypherpoker/wiki/BaseCardGame.as), intended to be loaded and started by an external [ILounge](https://github.com/monicanagent/cypherpoker/wiki/ILounge.as) implementation such as [InstantLocalLounge](https://github.com/monicanagent/cypherpoker/wiki/InstantLocalLounge.as).
+
+Source code and inline documentation: https://github.com/monicanagent/cypherpoker/blob/master/GameEngines/PokerCardGame/PokerCardGame.as
