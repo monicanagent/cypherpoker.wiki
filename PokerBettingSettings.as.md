@@ -1,3 +1,3 @@
 Handles the loading, updating, and saving of betting settings data for the game. An example of the type of data that is used to initialize this class instance may be found in the `<gametypes>` node of the game's [settings.xml](https://github.com/monicanagent/cypherpoker/blob/master/bin-output/PokerCardGame/xml/settings.xml) file.
 
-Source code and inline documentation: https://github.com/monicanagent/cypherpoker/blob/master/GameEngines/PokerCardGame/PokerBettingSettings.as
+Source code and inline documentation: https://github.com/monicanagent/cypherpoker/blob/master/GameEngines/PokerCardGame/src/PokerBettingSettings.as
