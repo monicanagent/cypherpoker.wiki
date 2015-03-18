@@ -18,11 +18,11 @@ To accommodate different game types the lounge defines an activity "leader" inst
 
 _cycle_
 
-A betting "cycle" is complete when all players have matched the highest current bet and either a new card is about to be dealt or the game is about to be completed.
+A betting "cycle" is complete when all players have matched the highest current bet. This means that a community card(s) is about to be dealt or the game is about to be completed.
 
 _round_
 
-Often players will refer to playing a few "hands" of poker but since this terminology is used in hand analysis the term "round" is used instead. A "round" is defined as a completed final cycle of betting on dealt cards, or if all but one player have folded. When new cards are dealt a new betting "round" begins.
+Often players will refer to playing a few "hands" of poker but since this terminology is used in hand analysis the term "round" is used instead. A "round" is defined as a completed final cycle of betting on completely dealt cards, or if all but one player have folded. When new player/private cards are dealt a new betting "round" begins.
 
 _game_
 
