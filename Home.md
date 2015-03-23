@@ -2,11 +2,14 @@ Welcome to the CypherPoker Wiki on GitHub. Here are some introductory pages for 
 
 **Getting and running CypherPoker**
 
+***
+
+
 CypherPoker is available for a wide variety of platforms supported by Adobe's Flash and AIR runtimes. The current minimum versions are 10.1 for Flash and 2 for AIR. 
 
 Install the runtime on your device first.
 
-` **Windows and OSX**: [https://get.adobe.com/air/](https://get.adobe.com/air/)
+**Windows and OSX**: [https://get.adobe.com/air/](https://get.adobe.com/air/)
 
 **Linux**: [https://helpx.adobe.com/air/kb/install-air-2-64-bit.html#main_Install_AIR_2_on_64_bit_Ubuntu_9_04](https://helpx.adobe.com/air/kb/install-air-2-64-bit.html#main_Install_AIR_2_on_64_bit_Ubuntu_9_04)
 
@@ -14,7 +17,7 @@ Install the runtime on your device first.
 
 For **iOS** the runtime is [bundled with the app](https://www.adobe.com/devnet/air/articles/air-on-ios-faq.html#b).
 
-**Web**: [https://get2.adobe.com/flashplayer/](https://get2.adobe.com/flashplayer/) `
+**Web**: [https://get2.adobe.com/flashplayer/](https://get2.adobe.com/flashplayer/)
 
 Install the game second.
 
@@ -40,17 +43,33 @@ In version 0.9 you must wait for the dealer role to be established. To do this o
 
 **Building CypherPoker from scratch**
 
+***
+
+
+
 https://github.com/monicanagent/cypherpoker/wiki/Building-CypherPoker-from-scratch
 
 **CypherPoker: Core Cryptographic Operations**
+
+***
+
+
 
 https://github.com/monicanagent/cypherpoker/wiki/CypherPoker:-Core-Cryptographic-Operations
 
 **CypherPoker: The Peer to Peer Poker Protocol**
 
+***
+
+
+
 https://github.com/monicanagent/cypherpoker/wiki/CypherPoker:-The-Peer-to-Peer-Poker-Protocol
 
 **CypherPoker: Software Architecture**
+
+***
+
+
 
 https://github.com/monicanagent/cypherpoker/wiki/CypherPoker:-Software-Architecture
 
