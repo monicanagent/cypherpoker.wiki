@@ -1,4 +1,4 @@
-Welcome to the CypherPoker Wiki on GitHub. Here are some introductory pages for understanding and working with the source code:
+Welcome to the CypherPoker Wiki on GitHub. Here are some introductory pages for running, understanding and working with the game:
 
 **Getting and running CypherPoker**
 
