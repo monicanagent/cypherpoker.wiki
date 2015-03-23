@@ -1,13 +1,10 @@
 Welcome to the CypherPoker Wiki on GitHub. Here are some introductory pages for running, understanding and working with the game:
 
-**Getting and running CypherPoker**
-
-***
-
+### Getting and running CypherPoker
 
 CypherPoker is available for a wide variety of platforms supported by Adobe's Flash and AIR runtimes. The current minimum versions are 10.1 for Flash and 2 for AIR. 
 
-### Install the runtime on your device first.
+## Install the runtime on your device first.
 
 **Windows and OSX**: [https://get.adobe.com/air/](https://get.adobe.com/air/)
 
@@ -19,7 +16,7 @@ For **iOS** the runtime is [bundled with the app](https://www.adobe.com/devnet/a
 
 **Web**: [https://get2.adobe.com/flashplayer/](https://get2.adobe.com/flashplayer/)
 
-### Install the game second.
+## Install the game second.
 
 **Windows, OSX, and Linux**: Get the contents of the "_AIR_" directory for the desired version, and open the included "_.air_" file - [https://github.com/monicanagent/cypherpoker/tree/master/builds](https://github.com/monicanagent/cypherpoker/tree/master/builds)
 
@@ -29,7 +26,7 @@ For **iOS** the runtime is [bundled with the app](https://www.adobe.com/devnet/a
 
 **Web**: Download and copy the contents of the "_web_" directory for the desired version to your web server without changing the structure - [https://github.com/monicanagent/cypherpoker/tree/master/builds](https://github.com/monicanagent/cypherpoker/tree/master/builds)
 
-### Run the game.
+## Run the game.
 
 **Windows, OSX, and Linux**: The installed application will currently appear as "InstantLocalLounge" on your home screen and may be launched like any other software.
 
@@ -41,35 +38,19 @@ For **iOS** the runtime is [bundled with the app](https://www.adobe.com/devnet/a
 
 In version 0.9 you must wait for the dealer role to be established. To do this open only one copy of the software and wait until the label of the main button changes to "_START GAME_". Additional players may then join in and the game may be started by the dealer by clicking on the button.
 
-**Building CypherPoker from scratch**
-
-***
-
-
+### Building CypherPoker from scratch
 
 https://github.com/monicanagent/cypherpoker/wiki/Building-CypherPoker-from-scratch
 
-**CypherPoker: Core Cryptographic Operations**
-
-***
-
-
+### CypherPoker: Core Cryptographic Operations
 
 https://github.com/monicanagent/cypherpoker/wiki/CypherPoker:-Core-Cryptographic-Operations
 
-**CypherPoker: The Peer to Peer Poker Protocol**
-
-***
-
-
+### CypherPoker: The Peer to Peer Poker Protocol
 
 https://github.com/monicanagent/cypherpoker/wiki/CypherPoker:-The-Peer-to-Peer-Poker-Protocol
 
-**CypherPoker: Software Architecture**
-
-***
-
-
+### CypherPoker: Software Architecture
 
 https://github.com/monicanagent/cypherpoker/wiki/CypherPoker:-Software-Architecture
 
