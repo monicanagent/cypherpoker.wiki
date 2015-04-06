@@ -9,6 +9,7 @@ The PokerHand class analyzes permutations of supplied cards and creates a numeri
 ### Scoring
 
 After sorting and grouping card the numeric rank of a hand is calculated as follows:
+
 `(matched hand points * _handPointsMultiplier) + (matched card facevalue * _matchMultiplier) + card facevalue ...`
 
 The first and largest portion calculates the points of the hand found by multiplying the "points" attribute value of the associated node. For example, if the player has a full house the "matched hand points" value would be 7 based on the associated data:
@@ -22,9 +23,13 @@ The second part of the calculation is repeated for every card that matches the h
 In the example of a full house using three aces and two queens would we use the **facevalue** value from the associated data nodes:
 
 `<card name="Ace of Spades" facevalue="1;14" facetext="ace" color="black" suit="spades" class="AceOfSpades" />`
+
 `<card name="Ace of Hearts" facevalue="1;14" facetext="ace" color="red" suit="hearts" class="AceOfHearts" />`
+
 `<card name="Ace of Diamonds" facevalue="1;14" facetext="ace" color="red" suit="diamonds" class="AceOfDiamonds" />`
+
 `<card name="Queen of Diamonds" facevalue="12" facetext="queen" color="red" suit="diamonds" class="QueenOfDiamonds" />`
+
 `<card name="Queen of Clubs" facevalue="12" facetext="queen" color="black" suit="clubs" class="QueenOfClubs" />`
 
 Because the hand definition defines aces as having a high value (**aces="high"**) we use the second **facevalue** number defined for aces in our calculation. The above example would therefore be calculated as:
