@@ -54,6 +54,14 @@ https://github.com/monicanagent/cypherpoker/wiki/CypherPoker:-The-Peer-to-Peer-P
 
 https://github.com/monicanagent/cypherpoker/wiki/CypherPoker:-Software-Architecture
 
+## Hand Analysis and Ranking
+
+Information on how hands are analyzed and ranked can be found at:
+
+https://github.com/monicanagent/cypherpoker/wiki/PokerHand.as
+
+https://github.com/monicanagent/cypherpoker/wiki/PokerHandAnalyzer.as
+
 ## Terminology
 
 During the construction of CypherPoker I've tried to stick as close to established Texas Hold'em naming conventions as possible. In a few instances, however, it was necessary to deviate from them in order to accommodate similarly named but functionally different pieces; these are explained below:
