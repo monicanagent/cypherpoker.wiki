@@ -8,7 +8,7 @@ The PokerHand class analyzes permutations of supplied cards and creates a numeri
 
 ### Scoring
 
-After sorting and grouping card the numeric rank of a hand is calculated as follows:
+After sorting and grouping cards the numeric rank of a hand is calculated as follows:
 
 `(matched hand points * _handPointsMultiplier) + (matched card facevalue * _matchMultiplier) + card facevalue ...`
 
