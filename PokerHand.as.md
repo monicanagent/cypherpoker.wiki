@@ -1,6 +1,6 @@
 Analyzes a sequence of 2 private cards and 3 community cards for the highest poker hand combination. Usually instantiated by the [PokerHandAnalyzer](https://github.com/monicanagent/cypherpoker/wiki/PokerHandAnalyzer.as) class.
 
-The PokerHand class analyzes permutations of supplied cards and creates a numerically ranked list of the best hands found. This is accomplished by computing values based on two pieces of [supplied XML configuration data](https://github.com/monicanagent/cypherpoker/blob/master/bin-output/PokerCardGame/xml/settings.xml): the **<cards>** node and the **<hands>** node.
+The PokerHand class analyzes permutations of supplied cards and creates a numerically ranked list of the best hands found. This is accomplished by computing values based on two pieces of [supplied XML configuration data](https://github.com/monicanagent/cypherpoker/blob/master/bin-output/PokerCardGame/xml/settings.xml): the `<cards>` node and the `<hands>` node.
 
 ### Sorting and Grouping
 
