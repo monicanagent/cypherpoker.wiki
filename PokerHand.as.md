@@ -15,9 +15,9 @@ The first and largest portion calculates the points of the hand found by multipl
 
 `<hand name="Full House" rank="23" points="7" aces="high" groupby="facevalue" match="facetext:*,*,*;facetext:*,*" />`
 
-This points value is multiplied by the __handPointsMultiplier_ value, a class constant currently set to 1000000. In the above example the first portion of the calculation will produce a value of 7000000.
+This points value is multiplied by the _handPointsMultiplier value, a class constant currently set to 1000000. In the above example the first portion of the calculation will produce a value of 7000000.
 
-The second part of the calculation is repeated for every card that matches the hand pattern. In the case of a full house this would include all 5 cards but other combinations may have fewer cards. For example, a pair would only calculate this value for 2 cards. Each matched card is multiplied by the __matchMultiplier_ class constant, currently set to 1000.
+The second part of the calculation is repeated for every card that matches the hand pattern. In the case of a full house this would include all 5 cards but other combinations may have fewer cards. For example, a pair would only calculate this value for 2 cards. Each matched card is multiplied by the _matchMultiplier class constant, currently set to 1000.
 
 In the example of a full house using three aces and two queens would we use the **facevalue** value from the associated data nodes:
 
