@@ -51,7 +51,7 @@ To illustrate this, consider the following combination supplied to PokerHand:
 `Queen of Hearts`
 `King of Hearts`
 
-In this case using `groupby="facetext"` will generate 4 groups, stores as arrays, based on the cards' definitions:
+In this case using `groupby="facetext"` will generate 4 groups, stored as arrays, based on the cards' definitions:
 
 `[Ace of Spades]`
 `[Two of Hearts, Two of Diamonds]`
