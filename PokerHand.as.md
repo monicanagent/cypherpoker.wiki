@@ -10,23 +10,20 @@ In CypherPoker a "matched" card or hand is one that matches a pattern defined in
 
 The valid attributes of a `<hand>` node are as follows:
 	
-name: The human-readable display name of the hand definition.
-rank: The numeric rank of the hand. Ranks start at 1 and must increase 
-uniquely by 1 for each new definition (the next highest rank must be 2, 
-the next one 3, etc.) This allows nodes to be stored in non-linear ways 
-within the XML data.
-points: The number of points awarded when this definition is matched 
-(see "" section below).
-aces: Specifies how ace values are calculated for this definition. 
-Valid values are "high" which causes the second facevalue value defined 
-for any matching aces (for example `facevalue="1;14"`) to be included 
+**name**: The human-readable display name of the hand definition.
+
+**rank**: The numeric rank of the hand. Ranks start at 1 and must increase uniquely by 1 for each new definition (the next highest rank must be 2, the next one 3, etc.) This allows nodes to be stored in non-linear ways within the XML data.
+
+**points**: The number of points awarded when this definition is matched (see "" section below).
+
+**aces**: Specifies how ace values are calculated for this definition. Valid values are "high" which causes the second facevalue value defined for any matching aces (for example `facevalue="1;14"`) to be included 
 in the points calculation, otherwise the "low" value is used instead.
-groupby: Defines how cards are initially grouped (see "Grouping" 
-below).
-sort: An optional node definining a secondary sorting operation (see 
-"Sorting" below).
-match: Defines the final match pattern for the definition (see 
-"Matching" below).
+
+**groupby**: Defines how cards are initially grouped (see "Grouping" below).
+
+**sort**: An optional node definining a secondary sorting operation (see "Sorting" below).
+
+**match**: Defines the final match pattern for the definition (see "Matching" below).
 
 Each `<hand>` definition is analyzed in order from highest to lowest rank on the cards provided to a PokerHand instance. As soon as a match is established the total points for the hand are calculated and the highest hand is considered found. It is technically possible for cards to match no provided definition 
 but usually the last node includes a catch-all match (`match="*"`).
