@@ -45,23 +45,23 @@ Based on this data the supplied cards are grouped as specified. For example, if 
 
 To illustrate this, consider the following combination supplied to PokerHand:
 	
-Ace of Spades
-Two of Hearts
-Two of Diamonds
-Queen of Hearts
-King of Hearts
+`Ace of Spades`
+`Two of Hearts`
+`Two of Diamonds`
+`Queen of Hearts`
+`King of Hearts`
 
 In this case using `groupby="facetext"` will generate 4 groups, stores as arrays, based on the cards' definitions:
 
-[Ace of Spades]
-[Two of Hearts, Two of Diamonds]
-[Queen of Hearts]
-[King of Hearts]
+`[Ace of Spades]`
+`[Two of Hearts, Two of Diamonds]`
+`[Queen of Hearts]`
+`[King of Hearts]`
 
 Using `groupby="color"` will produce only 2 groups:
 
-[Ace of Spades]
-[Two of Hearts, Two of Diamonds, Queen of Hearts, King of Hearts]
+`[Ace of Spades]`
+`[Two of Hearts, Two of Diamonds, Queen of Hearts, King of Hearts]`
 
 A wilcard grouping operation (`groupby="*"`) always produces only one group.
 
@@ -83,9 +83,9 @@ A match definition is made up of name-value pairs separated by semicolons (;). T
 
 This definition contains three groups:
 	
-facetext:*,*
-facetext:*,*
-facetext:*
+`facetext:*,*`
+`facetext:*,*`
+`facetext:*`
 
 To match the definition there must exist one group of cards two cards (*,*) containing any (*) facetext values, another group of two cards with any facetext values, and a final group of one card with any facetext value.
 
