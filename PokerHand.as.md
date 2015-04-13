@@ -30,7 +30,7 @@ but usually the last node includes a catch-all match (`match="*"`).
 
 ### Grouping
 
-The first operation applied to the supplied cards to prepare them for a match. Valid values for the `groupby` attribute include any attribute name defined for any card definition. For example, any of the following are valid:
+The first operation applied to the supplied cards to prepare them for a match is grouping. Valid values for the `groupby` attribute include any attribute name defined for any card definition. For example, any of the following are valid:
 	
 `groupby="facevalue"`
 `groupby="color"`
