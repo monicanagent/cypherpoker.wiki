@@ -2,9 +2,110 @@ Analyzes a sequence of 2 private cards and 3 community cards for the highest pok
 
 The PokerHand class analyzes permutations of supplied cards and creates a numerically ranked list of the best hands found. This is accomplished by computing values based on two pieces of [supplied XML configuration data](https://github.com/monicanagent/cypherpoker/blob/master/bin-output/PokerCardGame/xml/settings.xml): the `<cards>` node and the `<hands>` node.
 
-### Sorting and Grouping
+### Grouping, Sorting, and Matching
 
-[to complete]
+In CypherPoker a "matched" card or hand is one that matches a pattern defined in the game's XML definition, in the `<hands>` node. Here's an example that defines a high card (no match) pattern:
+
+`<hand name="High Card" rank="1" points="1" aces="high" groupby="facevalue" match="*" />`
+
+The valid attributes of a `<hand>` node are as follows:
+	
+name: The human-readable display name of the hand definition.
+rank: The numeric rank of the hand. Ranks start at 1 and must increase 
+uniquely by 1 for each new definition (the next highest rank must be 2, 
+the next one 3, etc.) This allows nodes to be stored in non-linear ways 
+within the XML data.
+points: The number of points awarded when this definition is matched 
+(see "" section below).
+aces: Specifies how ace values are calculated for this definition. 
+Valid values are "high" which causes the second facevalue value defined 
+for any matching aces (for example `facevalue="1;14"`) to be included 
+in the points calculation, otherwise the "low" value is used instead.
+groupby: Defines how cards are initially grouped (see "Grouping" 
+below).
+sort: An optional node definining a secondary sorting operation (see 
+"Sorting" below).
+match: Defines the final match pattern for the definition (see 
+"Matching" below).
+
+Each `<hand>` definition is analyzed in order from highest to lowest rank on the cards provided to a PokerHand instance. As soon as a match is established the total points for the hand are calculated and the highest hand is considered found. It is technically possible for cards to match no provided definition 
+but usually the last node includes a catch-all match (`match="*"`).
+
+### Grouping
+
+The first operation applied to the supplied cards to prepare them for a match. Valid values for the `groupby` attribute include any attribute name defined for any card definition. For example, any of the following are valid:
+	
+`groupby="facevalue"`
+`groupby="color"`
+`groupby="facetext"`
+
+Additional attributes may be found in any card definition:
+
+`<card name="Three of Clubs" facevalue="3" facetext="three" 
+color="black" suit="clubs" class="ThreeOfClubs" />`
+
+Based on this data the supplied cards are grouped as specified. For example, if `groupby="facetext"` is defined for a hand any supplied cards that have the same "facetext" attribute (name and value) are grouped together.
+
+To illustrate this, consider the following combination supplied to PokerHand:
+	
+Ace of Spades
+Two of Hearts
+Two of Diamonds
+Queen of Hearts
+King of Hearts
+
+In this case using `groupby="facetext"` will generate 4 groups, stores as arrays, based on the cards' definitions:
+
+[Ace of Spades]
+[Two of Hearts, Two of Diamonds]
+[Queen of Hearts]
+[King of Hearts]
+
+Using `groupby="color"` will produce only 2 groups:
+
+[Ace of Spades]
+[Two of Hearts, Two of Diamonds, Queen of Hearts, King of Hearts]
+
+A wilcard grouping operation (`groupby="*"`) always produces only one group.
+
+After sorting, groups are used in the Matching (see below) operation.
+
+### Sorting
+
+Sorting is an optional step performed with some `<hand>` definitions that arranges cards within their groups by their numeric `facevalue` attribue.
+
+A sort may be either "asc" (ascending) or "des" (descending). If not defined "asc" is assumed.
+
+### Matching
+
+In this final step the groups created in the Grouping step are compared against patterns defined in the `match` attribute. A single wildcard (`match="*"`) matches all cards in all groupings.
+
+A match definition is made up of name-value pairs separated by semicolons (;). The following is an example for a single permutation of two pairs:
+	
+`match="facetext:*,*;facetext:*,*;facetext:*"`
+
+This definition contains three groups:
+	
+facetext:*,*
+facetext:*,*
+facetext:*
+
+To match the definition there must exist one group of cards two cards (*,*) containing any (*) facetext values, another group of two cards with any facetext values, and a final group of one card with any facetext value.
+
+Any values are accepted with wildcards so a group match like `color:*,*` would also work in the above example.
+
+Groups aren't sorted so it's possible that the above definition for two pairs may not match. For this reason additional permutations are included to catch any combination of cards:
+
+`facetext:*,*;facetext:*;facetext:*,*"`
+`facetext:*;facetext:*,*;facetext:*,*"`
+
+Some `<hand>` definitions include specific values for matching, such as the following for a straight flush:
+	
+`facetext:ace,two,three,four,five`
+
+In this definition grouping is by "suit" (`groupby="suit"`) which should produce only one group. Ascending sorting is applied (`sort="asc"`) to produce a grouped list of cards which should match the `facetext` pattern "ace,two,three,four,five".
+
+The highest-ranking definition is always considered the best match whenever more than one definition matches the supplied cards.
 
 ### Scoring
 
