@@ -14,7 +14,7 @@ The valid attributes of a `<hand>` node are as follows:
 
 **rank**: The numeric rank of the hand. Ranks start at 1 and must increase uniquely by 1 for each new definition (the next highest rank must be 2, the next one 3, etc.) This allows nodes to be stored in non-linear ways within the XML data.
 
-**points**: The number of points awarded when this definition is matched (see "" section below).
+**points**: The number of points awarded when this definition is matched (see "Scoring" section below).
 
 **aces**: Specifies how ace values are calculated for this definition. Valid values are "high" which causes the second facevalue value defined for any matching aces (for example `facevalue="1;14"`) to be included 
 in the points calculation, otherwise the "low" value is used instead.
