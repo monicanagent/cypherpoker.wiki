@@ -16,7 +16,7 @@ The valid attributes of a `<hand>` node are as follows:
 
 **points**: The number of points awarded when this definition is matched (see "Scoring" section below).
 
-**aces**: Specifies how ace values are calculated for this definition. Valid values are "high" which causes the second facevalue value defined for any matching aces (for example `facevalue="1;14"`) to be included 
+**aces**: Specifies how ace values are calculated for this definition. A "high" value causes the second facevalue value defined for any matching aces (for example `facevalue="1;14"`) to be included 
 in the points calculation, otherwise the "low" value is used instead.
 
 **groupby**: Defines how cards are initially grouped (see "Grouping" below).
