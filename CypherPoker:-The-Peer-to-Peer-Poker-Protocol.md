@@ -82,9 +82,9 @@ In the context of P2P3, a clique is a number of players engaged in a mutual game
 
 ###Process F: Dropout Handling / Re-keying###
 
-1. The dealer broadcasts a re-keying request to all players. If the dealer is unavailable to perform this step, the next available player, as established by the betting order from Process E, assumes the role of a dealer and performs it. The dealer then performs step 2 as a player.
+1. When a peer disconnects from a clique or when a peer is virtually disconnected through group consensus or timeout, a re-keying operation is activated by all remaining peers.
 
-2. Upon receiving a re-keying request from the dealer each player stores their old K along with a timestamp, generates a new K using the established P, and encrypts all of the TPs established in Process A with the new K to produce a re-keying deck, RKD, which omits public cards and the cards in their hand. For example, if a player is holding 2 cards and 3 additional cards are publicly face-up from a 52 card deck they will encrypt the 47 remaining TPs. The player then generates a random encryption path and broadcasts their RKD to the next player for further encryption.
+2. Each player stores their old K along with a timestamp, generates a new K using the established P, and encrypts all of the TPs established in Process A with the new K to produce a re-keying deck, RKD, which omits public cards and the cards in their hand. For example, if a player is holding 2 cards and 3 additional cards are publicly face-up from a 52 card deck they will encrypt the 47 remaining TPs. The player then generates a random encryption path and broadcasts their RKD to the next player for further encryption.
 
 3. The next player to receive a RKD encrypts the included TEs with their newly generated K and broadcasts the results to the next player in the path specified in step 2.
 
@@ -95,6 +95,8 @@ In the context of P2P3, a clique is a number of players engaged in a mutual game
 Upon completion of the game it is possible to deduce what private cards dropped-out players had, but not necessarily how those cards were distributed.
 
 Process F has additional applications in games requiring card recycling but these are not implemented in P2P3.
+
+_Steps 1 and 2 were revised on April 24, 2014 to correctly reflect implemented drop-out functionality._
 
 ***
 
