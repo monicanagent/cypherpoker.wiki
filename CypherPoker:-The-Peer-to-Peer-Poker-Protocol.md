@@ -94,9 +94,9 @@ In the context of P2P3, a clique is a number of players engaged in a mutual game
 
 Upon completion of the game it is possible to deduce what private cards dropped-out players had, but not necessarily how those cards were distributed.
 
-Process F has additional applications in games requiring card recycling but these are not implemented in P2P3.
+_Steps 1 and 2 were revised on April 24, 2015 to correctly reflect implemented drop-out functionality._
 
-_Steps 1 and 2 were revised on April 24, 2014 to correctly reflect implemented drop-out functionality._
+Process F has additional applications in games requiring card recycling but these are not implemented in P2P3.
 
 ***
 
