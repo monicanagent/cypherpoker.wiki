@@ -8,7 +8,7 @@ CypherPoker is available for a wide variety of platforms supported by Adobe's Fl
 
 **Windows and OSX**: [https://get.adobe.com/air/](https://get.adobe.com/air/)
 
-**Linux**: [https://helpx.adobe.com/air/kb/install-air-2-64-bit.html#main_Install_AIR_2_on_64_bit_Ubuntu_9_04](https://helpx.adobe.com/air/kb/install-air-2-64-bit.html#main_Install_AIR_2_on_64_bit_Ubuntu_9_04)
+**Linux**: [https://helpx.adobe.com/air/kb/install-air-2-64-bit.html](https://helpx.adobe.com/air/kb/install-air-2-64-bit.html)
 
 **Android**: [https://play.google.com/store/apps/details?id=com.adobe.air](https://play.google.com/store/apps/details?id=com.adobe.air)
 
