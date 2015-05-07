@@ -96,8 +96,6 @@ Upon completion of the game it is possible to deduce what private cards dropped-
 
 _Steps 1 and 2 were revised on April 24, 2015 to correctly reflect implemented drop-out functionality._
 
-Process F has additional applications in games requiring card recycling but these are not implemented in P2P3.
-
 ***
 
 Note: Where values are described as "random" it's understood that algorithmically-generated values are pseudo-random. Pseudo-random sources must have sufficient entropy to be considered cryptographically secure but truly random sources such as hardware generators are ideal.
