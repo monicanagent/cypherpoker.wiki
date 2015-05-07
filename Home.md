@@ -28,9 +28,9 @@ For **iOS** the runtime is [bundled with the app](https://www.adobe.com/devnet/a
 
 ### Run the game.
 
-**Windows, OSX, and Linux**: The installed application will currently appear as "InstantLocalLounge" on your home screen and may be launched like any other software.
+**Windows, OSX, and Linux**: The installed application will appear as "CypherPoker" (as of version 1.0b) or "InstantLocalLounge" (v0.9b) on your home screen and may be launched like any other software.
 
-**Android**: The installed app will currently appear as "InstantLocalLounge" in your list of installed software and may be launched like any other app.
+**Android**: The installed app will appear as "CypherPoker" (as of version 1.0b) or "InstantLocalLounge" (v0.9b) in your list of installed software and may be launched like any other app.
 
 **iOS**: Not yet available.
 
