@@ -113,8 +113,8 @@ D: decryption key
 1. Generate K and matching D using a predetermined shared prime value for a sufficiently secure, shared CBL
 2. Generate N+1 secure integer mappings that map sequentially to integers 1 through N+1
 3. Using K, encrypt and shuffle the mappings generated in step 2 and send the results to next player for encryption.
-4. The next player generates their own K* and uses it to encrypt and shuffle the received values, and sends the results to the next player.
-5. Step 4 is repeated until all players have shuffled and encypted the values. The final result is broadcast to all players.
+4. The next player generates their own K* and uses it to encrypt the received values, shuffles the results, and sends them to the next player.
+5. Step 4 is repeated until all players have shuffled and encrypted the values. The final result is broadcast to all players.
 6. Select a multi-encrypted value and send the selection to the next player.
 7. The next player selects a multi-encrypted value that has not yet been selected and sends their selection to the next player.
 8. Step 7 is repeated until all multi-encypted values except one have been selected.
