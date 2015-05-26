@@ -120,7 +120,7 @@ D: decryption key
 8. Step 7 is repeated until all multi-encypted values except one have been selected.
 9. All players broadcast their K for this operation. The selected multi-encrypted values are decrypted and compared.
 
-* Players may pre-generate their K prior to this step.
+`* Players may pre-generate their K prior to this step.`
 
 ###Comparison
 
