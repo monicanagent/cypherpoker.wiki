@@ -96,6 +96,42 @@ Upon completion of the game it is possible to deduce what private cards dropped-
 
 _Steps 1 and 2 were revised on April 24, 2015 to correctly reflect implemented drop-out functionality._
 
+###Process G: Rochambeau (Start Game) Protocol###
+
+The following protocol is used to determine the initial leader or dealer role and is invoked by each player when either a remote or local "start game" signal is received. This signal may be manually or automatically invoked, for example, when a specific number of players have joined a clique.
+
+###Definitions
+
+Secure integer: a positive integer sufficiently secure for use as a plaintext value; for example, a non-zero quadratic residue
+Mapping: a secure value mapped directly to a single (usually sequential) numeric value
+N: the number of connected players
+K: encryption key
+D: decryption key
+
+###Operation
+
+1. Generate K and matching D using a predetermined shared prime value for a sufficiently secure, shared CBL
+2. Generate N+1 secure integer mappings that map sequentially to integers 1 through N+1
+3. Using K, encrypt and shuffle the mappings generated in step 2 and send the results to next player for encryption.
+4. The next player generates their own K* and uses it to encrypt and shuffle the received values, and sends the results to the next player.
+5. Step 4 is repeated until all players have shuffled and encypted the values. The final result is broadcast to all players.
+6. Select a multi-encrypted value and send the selection to the next player.
+7. The next player selects a multi-encrypted value that has not yet been selected and sends their selection to the next player.
+8. Step 7 is repeated until all multi-encypted values except one have been selected.
+9. All players broadcast their K for this operation. The selected multi-encrypted values are decrypted and compared.
+
+* Players may pre-generate their K prior to this step.
+
+###Comparison
+
+As with the game of Rochambeau, every sequential mapped integer from step 2 defeats the one before it and the first defeats the last. 
+
+For example, in a two player scenario the sequentially mapped integers are: 1, 2, 3
+
+In this illustration 3 defeats 2, 2 defeats 1, and 1 defeats 3. An "upwards" defeat cycle is also suitable but is not currently implemented.
+
+Because each player executes this protocol, N results with one winner each are produced. Therefore, cliques with odd N can determine the leader role in one operation whereas even N cliques, except where N is 2, may require multiple operations involving only the winners of preceding operations. The player with the largest number of wins in the final operation becomes the leader.
+
 ***
 
 Note: Where values are described as "random" it's understood that algorithmically-generated values are pseudo-random. Pseudo-random sources must have sufficient entropy to be considered cryptographically secure but truly random sources such as hardware generators are ideal.
