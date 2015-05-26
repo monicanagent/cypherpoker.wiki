@@ -100,7 +100,7 @@ _Steps 1 and 2 were revised on April 24, 2015 to correctly reflect implemented d
 
 The following protocol is used to determine the initial leader or dealer role and is invoked by each player when either a remote or local "start game" signal is received. This signal may be manually or automatically invoked, for example, when a specific number of players have joined a clique.
 
-###Definitions
+##Additional Definitions
 
 Secure integer: a positive integer sufficiently secure for use as a plaintext value; for example, a non-zero quadratic residue
 Mapping: a secure value mapped directly to a single (usually sequential) numeric value
@@ -108,7 +108,7 @@ N: the number of connected players
 K: encryption key
 D: decryption key
 
-###Operation
+##Operation
 
 1. Generate K and matching D using a predetermined shared prime value for a sufficiently secure, shared CBL
 2. Generate N+1 secure integer mappings that map sequentially to integers 1 through N+1
