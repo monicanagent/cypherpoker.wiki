@@ -130,7 +130,7 @@ For example, in a two player scenario the sequentially mapped integers are: 1, 2
 
 In this illustration 3 defeats 2, 2 defeats 1, and 1 defeats 3. An "upwards" defeat cycle is also suitable but is not currently implemented.
 
-Because each player executes this protocol, N results with one winner each are produced. Therefore, cliques with odd N can determine the leader role in one operation whereas even N cliques, except where N is 2, may require multiple operations involving only the winners of preceding operations. The player with the largest number of wins in the final operation becomes the leader.
+Because each player executes this protocol, N results with exactly one winner each are produced. If more than one player has the highest number of wins, those players repeat the protocol until only one player remains. That player becomes the leader/dealer.
 
 ***
 
