@@ -103,9 +103,13 @@ The following protocol is used to determine the initial leader or dealer role an
 ####Additional Definitions
 
 Secure integer: a positive integer sufficiently secure for use as a plaintext value; for example, a non-zero quadratic residue
+
 Mapping: a secure value mapped directly to a single (usually sequential) numeric value
+
 N: the number of connected players
+
 K: encryption key
+
 D: decryption key
 
 ####Operation
