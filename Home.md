@@ -8,8 +8,6 @@ CypherPoker is available for a wide variety of platforms supported by Adobe's Fl
 
 **Windows and OSX**: [https://get.adobe.com/air/](https://get.adobe.com/air/)
 
-**Linux**: [https://helpx.adobe.com/air/kb/install-air-2-64-bit.html](https://helpx.adobe.com/air/kb/install-air-2-64-bit.html)
-
 **Android**: [https://play.google.com/store/apps/details?id=com.adobe.air](https://play.google.com/store/apps/details?id=com.adobe.air)
 
 For **iOS** the runtime is [bundled with the app](https://www.adobe.com/devnet/air/articles/air-on-ios-faq.html#b).
@@ -18,7 +16,7 @@ For **iOS** the runtime is [bundled with the app](https://www.adobe.com/devnet/a
 
 ### Install the game second.
 
-**Windows, OSX, and Linux**: Get the contents of the "_AIR_" directory for the desired version, and open the included "_.air_" file - [https://github.com/monicanagent/cypherpoker/tree/master/builds](https://github.com/monicanagent/cypherpoker/tree/master/builds)
+**Window and OSX**: Get the contents of the "_AIR_" directory for the desired version, and open the included "_.air_" file - [https://github.com/monicanagent/cypherpoker/tree/master/builds](https://github.com/monicanagent/cypherpoker/tree/master/builds)
 
 **Android**: Download and run the APK file from the "_Android_" directory for the desired version - [https://github.com/monicanagent/cypherpoker/tree/master/builds](https://github.com/monicanagent/cypherpoker/tree/master/builds)
 
@@ -28,7 +26,7 @@ For **iOS** the runtime is [bundled with the app](https://www.adobe.com/devnet/a
 
 ### Run the game.
 
-**Windows, OSX, and Linux**: The installed application will appear as "CypherPoker" (as of version 1.0b) or "InstantLocalLounge" (v0.9b) on your home screen and may be launched like any other software.
+**Windows and OSX**: The installed application will appear as "CypherPoker" (as of version 1.0b) or "InstantLocalLounge" (v0.9b) on your home screen and may be launched like any other software.
 
 **Android**: The installed app will appear as "CypherPoker" (as of version 1.0b) or "InstantLocalLounge" (v0.9b) in your list of installed software and may be launched like any other app.
 
