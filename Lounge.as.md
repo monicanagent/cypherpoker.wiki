@@ -1,0 +1,3 @@
+The main class implementing a basic Lounge, usually extended by implementations for specific runtimes. The Lounge class creates or joins a clique, starts the [Rochambeau](https://github.com/monicanagent/cypherpoker/wiki/Rochambeau.as) process, and starts the game when ready.
+
+Source code and inline documentation: https://github.com/monicanagent/cypherpoker/blob/master/Lounge/common/org/cg/Lounge.as
