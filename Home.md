@@ -6,6 +6,8 @@ CypherPoker is available for a wide variety of platforms supported by Adobe's Fl
 
 You can try the current version here: [http://cypherpoker.org/play/](http://cypherpoker.org/play/)
 
+...or...
+
 ### Install the runtime on your device first.
 
 **Windows and OSX**: [https://get.adobe.com/air/](https://get.adobe.com/air/)
