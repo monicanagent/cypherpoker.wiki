@@ -7,7 +7,7 @@ a) CryptoWorker (https://github.com/monicanagent/cypherpoker/blob/master/Librari
 
 b) Poker Card Game (https://github.com/monicanagent/cypherpoker/blob/master/GameEngines/PokerCardGame/PokerCardGame.as3proj)
 
-c) Lounge (https://github.com/monicanagent/cypherpoker/blob/master/Lounge/InstantLocalLounge-web/InstantLocalLounge-web.as3proj)
+c) Lounge (https://github.com/monicanagent/cypherpoker/blob/master/Lounge/web/Lounge-web.as3proj)
 
 **Final binary output is generated into the root "bin-output" directory.**
 
