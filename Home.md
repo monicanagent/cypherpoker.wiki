@@ -2,7 +2,7 @@ Welcome to the CypherPoker Wiki on GitHub. Here are some introductory pages for 
 
 ## Getting and running CypherPoker
 
-CypherPoker is available for a wide variety of platforms supported by Adobe's Flash and AIR runtimes. The current minimum versions are 10.1 for Flash and 2 for AIR. 
+CypherPoker is available for a wide variety of platforms supported by Adobe's Flash and AIR runtimes. The current minimum versions are 11.6 for Flash and 3.6 for AIR. 
 
 ### Install the runtime on your device first.
 
