@@ -48,4 +48,4 @@ Often players will refer to playing a few "hands" of poker but since this termin
 
 _game_
 
-A "game" is composed of multiple "rounds" and is complete when all but one player have a 0 balance or have dropped out.
+A "game" is composed of multiple "rounds" and is complete when all but one player have a 0 balance or have dropped out. In non-buy-in/tournament play games continue indefinitely until all but one players have resigned.
