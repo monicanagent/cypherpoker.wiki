@@ -1,6 +1,6 @@
 ### On Windows
 
-These instructions apply to the "trunk" version of the source code. This is the most current and also most unstable version since this is the current development location. For stable builds, retrieve and compile one of the code branches: https://github.com/monicanagent/cypherpoker/branches
+These instructions apply to the "trunk" version of the source code. This is the most current but also most unstable version since this is the primary development location. For stable builds, retrieve and compile one of the code branches: https://github.com/monicanagent/cypherpoker/branches
 
 1. Set up your development environment: https://github.com/monicanagent/cypherpoker/wiki/Setting-up-the-development-environment
 2. Open and compile the individual sub-projects in the following order:
