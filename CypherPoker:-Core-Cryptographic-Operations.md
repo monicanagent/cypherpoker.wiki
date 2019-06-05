@@ -1,10 +1,10 @@
 This section describes generic cryptographic operations extended from the "Mental Poker" protocol by Shamir, Rivest, and Adleman (SRA).
 
-####Notes####
+#### Note
 
 The deciding factor in what constitutes a completed "activity", as used below, is the point in the process when cryptographic verification may take place. This is determined in the protocol implementation.
 
-###Key Generation###
+### Key Generation
 
 In most activity transactions the crypto key pair, K, is kept private. It is released publicly once the activity has fully completed and requires verification. Multiple K such as may be generated during re-keying operations are stored in a key chain, KC.
 
@@ -20,7 +20,7 @@ In most activity transactions the crypto key pair, K, is kept private. It is rel
 
     ** This means a trade-off between security and performance and the limitations of the host environment (device hardware, operating system, etc.)
 
-###Token Generation###
+### Token Generation
 
 Tokens are the operational values in activities such as the cards in card games. To address the "leaky cards" problem identified by Don Coppersmith, only CB-length quadratic residues mod P are used as plaintext values, thereby ensuring that encrypted values are also quadratic residues mod P.
 
