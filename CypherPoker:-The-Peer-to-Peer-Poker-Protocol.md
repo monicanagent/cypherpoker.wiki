@@ -1,6 +1,6 @@
 This section describes the Peer to Peer Poker Protocol, P2P3, which uses the operations described in the "[Core Cryptographic Operations](https://github.com/monicanagent/cypherpoker/wiki/CypherPoker:-Core-Cryptographic-Operations)" section. Other commutative cryptosystems may be suitable but are not currently implemented. P2P3 is designed primarily for peer to peer community card poker game exchanges in which card recycling is not required.
 
-####Some Cryptographic Definitions####
+#### Some Cryptographic Definitions
 
 CB length or CBL – The Cryptographic Byte length of the parameters: P, KE, KD, TP, TE
 
@@ -12,7 +12,7 @@ TP – Plaintext token. In the context of P2P3 this is a face-up or known card.
 
 TE – Encrypted token. In the context of P2P3 this is a face-down or unknown card.
 
-####Notes####
+#### Notes
 
 In the context of P2P3, a participant is a player. A dealer is a special type of player with additional requirements.
 
@@ -24,7 +24,7 @@ Paths may be randomized or algorithmically generated for security, performance a
 
 In the context of P2P3, a clique is a number of players engaged in a mutual game. A game is considered terminated when less than two players remain in a clique.
 
-###Process A: Deck Generation###
+### Process A: Deck Generation
 
 1.T he dealer generates P. This value is broadcast to all players.
 
@@ -40,7 +40,7 @@ In the context of P2P3, a clique is a number of players engaged in a mutual game
 
 7. Step 5 is repeated until all players have encrypted and shuffled the TEs from previous operations. The final result is a randomized, multi-encrypted token "deck", or RED. The dealer broadcasts the RED to all players.
 
-###Process B: Deal###
+### Process B: Deal
 
 1. The dealer generates a random path and broadcasts a selection operation request to the first player in the path.
 
@@ -48,7 +48,7 @@ In the context of P2P3, a clique is a number of players engaged in a mutual game
 
 3. Step 2 is repeated until the final player in the path specified in step 1 has completed step 2. This final player broadcasts the remaining RED to all players.
 
-###Process C: Private / Hole Card Reveal###
+### Process C: Private / Hole Card Reveal
 
 1. The player establishes a random decryption path terminating at themselves and broadcasts a decryption request along with their chosen TEs to the first player specified in the path.
 
@@ -56,7 +56,7 @@ In the context of P2P3, a clique is a number of players engaged in a mutual game
 
 3. Step 2 is repeated until the final player, the initiating player, decrypts the TEs using their private KD. The resulting TPs should map to the card value(s) from Process A step 2.
 
-###Process D: Community / Flop Card Selection###
+### Process D: Community / Flop Card Selection
 
 1. The dealer generates a random decryption path and the appropriate number of TEs for the game phase. The chosen cards are broadcast to the next player specified in the path. This step may also be initiated by a player and without requiring a self-terminating path since the operations produce public (community) card values.
 
@@ -64,7 +64,7 @@ In the context of P2P3, a clique is a number of players engaged in a mutual game
 
 3. The final player in the path specified in step 1 completes the final decryption of the chosen TEs to produce TPs that map to the card value(s) from Process A step 2. The chosen TPs are broadcast to all players.
 
-###Process E: Betting###
+### Process E: Betting###
 
 1. Betting limits, blinds values, and other betting settings are broadcast by the dealer to all players.
 
@@ -80,7 +80,7 @@ In the context of P2P3, a clique is a number of players engaged in a mutual game
 
 7. If a new game is initiated, all values are re-generated starting with Process A with the exception of the betting order, as established in step 2, which remains in place until the game is terminated or a winning player is established.
 
-###Process F: Dropout Handling / Re-keying###
+### Process F: Dropout Handling / Re-keying
 
 1. When a peer disconnects from a clique or when a peer is virtually disconnected through group consensus or timeout, a re-keying operation is activated by all remaining peers.
 
@@ -96,11 +96,11 @@ Upon completion of the game it is possible to deduce what private cards dropped-
 
 _Steps 1 and 2 were revised on April 24, 2015 to correctly reflect implemented drop-out functionality._
 
-###Process G: Rochambeau (Start Game) Protocol###
+### Process G: Rochambeau (Start Game) Protocol
 
 The following protocol is used to determine the initial leader or dealer role and is invoked by each player when either a remote or local "start game" signal is received. This signal may be manually or automatically invoked, for example, when a specific number of players have joined a clique.
 
-####Additional Definitions
+#### Additional Definitions
 
 Secure integer: a positive integer sufficiently secure for use as a plaintext value; for example, a non-zero quadratic residue
 
@@ -112,7 +112,7 @@ K: encryption key
 
 D: decryption key
 
-####Operation
+#### Operation
 
 1. Generate K and matching D using a predetermined shared prime value for a sufficiently secure, shared CBL
 2. Generate N+1 secure integer mappings that map sequentially to integers 1 through N+1
@@ -126,7 +126,7 @@ D: decryption key
 
 `* Players may pre-generate their K prior to this step.`
 
-###Comparison
+### Comparison
 
 As with the game of Rochambeau, every sequential mapped integer from step 2 defeats the one before it and the first defeats the last. 
 
