@@ -134,7 +134,7 @@ For example, in a two player scenario the sequentially mapped integers are: 1, 2
 
 In this illustration 3 defeats 2, 2 defeats 1, and 1 defeats 3. An "upwards" defeat cycle is also suitable but is not currently implemented.
 
-Because each player executes this protocol, N results with exactly one winner each are produced. If more than one player has the highest number of wins, those players repeat the protocol until only one player remains. That player becomes the leader/dealer.
+Because each player executes this protocol, often repeatedly, N results with exactly one winner each are produced. If more than one player has the highest number of wins, those players repeat the protocol until only one player remains. That player becomes the leader/dealer.
 
 ***
 
