@@ -64,7 +64,7 @@ In the context of P2P3, a clique is a number of players engaged in a mutual game
 
 3. The final player in the path specified in step 1 completes the final decryption of the chosen TEs to produce TPs that map to the card value(s) from Process A step 2. The chosen TPs are broadcast to all players.
 
-### Process E: Betting###
+### Process E: Betting
 
 1. Betting limits, blinds values, and other betting settings are broadcast by the dealer to all players.
 
