@@ -26,7 +26,7 @@ In the context of P2P3, a clique is a number of players engaged in a mutual game
 
 ### Process A: Deck Generation
 
-1.T he dealer generates P. This value is broadcast to all players.
+1. The dealer generates P. This value is broadcast to all players.
 
 2. The dealer generates 52 plaintext tokens, TPs, mapped sequentially to cards in a static "deck". More than one set of tokens may be generated and mapped in this step if desired.
 
