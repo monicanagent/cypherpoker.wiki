@@ -10,13 +10,13 @@ In most activity transactions the crypto key pair, K, is kept private. It is rel
 
 1. At or before activity startup a group crypto byte length, CB, is determined for subsequent operations. The CB length is the baseline value of desired cryptographic security, performance, and host environment support**.
 
-2. A random CB-length prime integer, P, is generated using Maurer's Method by the activity leader. This value is shared with all participants for subsequent operations.
+2. A random CB-length prime integer, P, is generated using an efficient method by the activity leader. This value is shared with all participants for subsequent operations.
 
 3. Each participant generates a private random asymmetric crypto key pair, K, consisting of two key halves KE and KD:
 
     a) KE is calculated by generating a random CB-length integer, testing it for validity, and repeating if the test fails. KE is valid if gcd (KE, phi(P))=1, where phi is Euler's totient function (equivalent to P-1 since P is prime) and gcd is the greatest common divisor function.
 
-    b) KD is calculated as the modular multiplicative inverse of KE using the Extended Euclidean algorithm, or egcd function.
+    b) KD is calculated as the modular multiplicative inverse of KE.
 
     ** This means a trade-off between security and performance and the limitations of the host environment (device hardware, operating system, etc.)
 
