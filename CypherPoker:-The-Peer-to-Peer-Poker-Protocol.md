@@ -2,7 +2,7 @@ This section describes the Peer to Peer Poker Protocol, P2P3, which uses the ope
 
 #### Some Cryptographic Definitions
 
-CB length or CBL – The Cryptographic Byte length of the parameters: P, KE, KD, TP, TE
+CB length or CBL – The Cryptographic _Byte_ Length of the parameters: P, KE, KD, TP, TE
 
 P – A prime number. This value is shared publicly.
 
